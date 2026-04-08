@@ -4,6 +4,8 @@ const ASSETS = [
     '/index.html',
     '/manifest.json',
     '/og-image.svg',
+    '/favicon.svg',
+    '/favicon.png',
     '/pages/vs-cssgradient.html',
     '/pages/vs-uigradients.html',
     '/pages/gradient-generator-for-web-design.html',
