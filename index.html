@@ -146,6 +146,8 @@
             font-family: var(--font-body);
             background: var(--bg);
             color: var(--text-primary);
+        }
+        .app-container {
             height: 100vh;
             display: flex;
             flex-direction: column;
@@ -662,6 +664,9 @@
 </head>
 <body>
 
+    <!-- App Container (100vh) -->
+    <div class="app-container">
+
     <!-- Header -->
     <header class="header">
         <a href="/" class="header-brand">freegradientgen.app</a>
@@ -786,6 +791,8 @@
 
     <!-- Toast -->
     <div class="toast" id="toast"></div>
+
+    </div><!-- /app-container -->
 
     <!-- SEO Content -->
     <div class="seo-content">
