@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gradientgen-v1';
+const CACHE_NAME = 'gradientgen-v2';
 const ASSETS = [
     '/',
     '/index.html',
@@ -6,6 +6,8 @@ const ASSETS = [
     '/og-image.svg',
     '/favicon.svg',
     '/favicon.png',
+    '/llms.txt',
+    '/llms-full.txt',
     '/pages/vs-cssgradient.html',
     '/pages/vs-uigradients.html',
     '/pages/gradient-generator-for-web-design.html',

@@ -36,5 +36,16 @@ freegradientgen.app is a free, browser-based CSS gradient generator. Create stun
 - freecolorpalettegenerator.app — Color palette generator
 - freecssboxshadowgenerator.app — CSS box shadow generator
 
+## Pages
+- [Home — Free CSS Gradient Generator](https://freegradientgen.app/): Main gradient generator tool with live preview
+- [vs cssgradient.io](https://freegradientgen.app/pages/vs-cssgradient.html): Comparison with cssgradient.io
+- [vs uiGradients](https://freegradientgen.app/pages/vs-uigradients.html): Comparison with uiGradients
+- [Gradient Generator for Web Design](https://freegradientgen.app/pages/gradient-generator-for-web-design.html): How gradients improve web design
+- [How to Create CSS Gradients](https://freegradientgen.app/pages/how-to-create-css-gradients.html): Guide to linear, radial, and conic gradients
+- [Best Free Gradient Generator 2026](https://freegradientgen.app/pages/best-free-gradient-generator-2026.html): Why freegradientgen.app is the best free option
+
+## Full Content
+For the complete text content of all pages, see [llms-full.txt](https://freegradientgen.app/llms-full.txt).
+
 ## URL
 https://freegradientgen.app/
