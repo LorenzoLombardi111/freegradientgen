@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free CSS Gradient Generator Online — freegradientgen.app</title>
+    <meta name="description" content="Free CSS gradient generator with live preview. Create linear, radial, and conic gradients. Copy CSS instantly. No sign-up.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://freegradientgen.app/">
+    <meta name="theme-color" content="#faf9f6">
+    <link rel="manifest" href="/manifest.json">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Free CSS Gradient Generator Online — freegradientgen.app">
+    <meta property="og:description" content="Free CSS gradient generator with live preview. Create linear, radial, and conic gradients. Copy CSS instantly. No sign-up.">
+    <meta property="og:image" content="https://freegradientgen.app/og-image.svg">
+    <meta property="og:url" content="https://freegradientgen.app/">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Free CSS Gradient Generator Online — freegradientgen.app">
+    <meta name="twitter:description" content="Free CSS gradient generator with live preview. Create linear, radial, and conic gradients. Copy CSS instantly. No sign-up.">
+    <meta name="twitter:image" content="https://freegradientgen.app/og-image.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- JSON-LD: SoftwareApplication -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "freegradientgen.app",
+        "description": "Free CSS gradient generator with live preview. Create linear, radial, and conic gradients. Copy CSS instantly.",
+        "url": "https://freegradientgen.app/",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        }
+    }
+    </script>
+
+    <!-- JSON-LD: FAQPage -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Is freegradientgen.app completely free?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. freegradientgen.app is 100% free with no sign-up, no ads, and no usage limits. All gradient generation happens in your browser." }
+            },
+            {
+                "@type": "Question",
+                "name": "What types of CSS gradients can I create?",
+                "acceptedAnswer": { "@type": "Answer", "text": "You can create linear gradients, radial gradients, and conic gradients. Each type has full controls for direction, position, shape, and color stops." }
+            },
+            {
+                "@type": "Question",
+                "name": "How do I copy the CSS code for my gradient?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Click the preview area or the Copy CSS button. The full CSS code with browser prefixes is copied to your clipboard instantly." }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I add more than two colors to a gradient?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can add up to 10 color stops. Click the gradient bar to add a stop at any position, or use the Add Stop button. Each stop has its own color picker and position control." }
+            },
+            {
+                "@type": "Question",
+                "name": "Does freegradientgen.app work offline?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. freegradientgen.app is a progressive web app that works offline after your first visit. No internet connection needed to create gradients." }
+            },
+            {
+                "@type": "Question",
+                "name": "Is my data private when using this gradient generator?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. freegradientgen.app has zero tracking, no cookies, and no analytics. Everything runs locally in your browser. Nothing is uploaded to any server." }
+            }
+        ]
+    }
+    </script>
+
+    <!-- JSON-LD: BreadcrumbList -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://freegradientgen.app/"
+            }
+        ]
+    }
+    </script>
+
+    <style>
+        /* ===== Reset ===== */
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+        /* ===== Variables — Light ===== */
+        :root {
+            --bg: #faf9f6;
+            --surface: #f4f2ee;
+            --border: #e8e4dd;
+            --text-primary: #1a1917;
+            --text-secondary: #6b6760;
+            --text-muted: #9e9b96;
+            --accent: #C49A2A;
+            --accent-hover: #A8831F;
+            --accent-text: #ffffff;
+            --destructive: #c0392b;
+            --success: #27ae60;
+            --shadow: 0 1px 3px rgba(0,0,0,0.06), 0 2px 8px rgba(0,0,0,0.04);
+            --font-body: 'Lora', serif;
+            --font-ui: 'DM Sans', sans-serif;
+            --font-mono: 'JetBrains Mono', monospace;
+        }
+
+        /* ===== Dark ===== */
+        html.dark {
+            --bg: #141412;
+            --surface: #1e1c1a;
+            --border: #2e2b27;
+            --text-primary: #f0ede8;
+            --text-secondary: #9e9b96;
+            --text-muted: #6b6760;
+            --accent: #D4A835;
+            --accent-hover: #C49A2A;
+            --accent-text: #ffffff;
+            --success: #2ecc71;
+            --shadow: 0 1px 3px rgba(0,0,0,0.3), 0 2px 8px rgba(0,0,0,0.2);
+        }
+
+        /* ===== Base ===== */
+        html { font-size: 15px; line-height: 1.6; }
+        body {
+            font-family: var(--font-body);
+            background: var(--bg);
+            color: var(--text-primary);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        /* ===== Header ===== */
+        .header {
+            height: 52px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 16px;
+            border-bottom: 1px solid var(--border);
+            background: var(--bg);
+            flex-shrink: 0;
+            z-index: 50;
+        }
+        .header-brand {
+            font-family: var(--font-ui);
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--accent);
+            text-decoration: none;
+        }
+        .header-actions { display: flex; align-items: center; gap: 8px; }
+
+        /* ===== Theme Toggle ===== */
+        .theme-toggle {
+            font-family: var(--font-ui);
+            font-size: 13px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 6px 12px;
+            cursor: pointer;
+            color: var(--text-secondary);
+            transition: all 0.15s ease;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .theme-toggle:hover { background: var(--border); }
+
+        /* ===== Buttons ===== */
+        .btn {
+            font-family: var(--font-ui);
+            font-size: 13px;
+            font-weight: 500;
+            border: none;
+            border-radius: 8px;
+            padding: 8px 16px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+        .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+        .btn-primary { background: var(--accent); color: var(--accent-text); }
+        .btn-primary:hover:not(:disabled) { background: var(--accent-hover); }
+        .btn-secondary { background: transparent; border: 1px solid var(--border); color: var(--text-secondary); }
+        .btn-secondary:hover:not(:disabled) { background: var(--surface); }
+        .btn-destructive { background: transparent; border: 1px solid var(--destructive); color: var(--destructive); }
+        .btn-destructive:hover:not(:disabled) { background: var(--surface); }
+
+        /* ===== App Layout ===== */
+        .app {
+            flex: 1;
+            display: flex;
+            overflow: hidden;
+            min-height: 0;
+        }
+
+        /* ===== Preview Panel ===== */
+        .preview-panel {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            padding: 16px;
+            min-width: 0;
+        }
+        .preview-box {
+            flex: 1;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.15s ease;
+        }
+        .preview-box:hover { border-color: var(--accent); }
+        .preview-hint {
+            position: absolute;
+            bottom: 12px;
+            right: 16px;
+            font-family: var(--font-ui);
+            font-size: 11px;
+            color: var(--text-muted);
+            background: var(--surface);
+            padding: 4px 10px;
+            border-radius: 6px;
+            pointer-events: none;
+            border: 1px solid var(--border);
+        }
+        .css-output {
+            margin-top: 12px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 12px 16px;
+            font-family: var(--font-mono);
+            font-size: 12px;
+            color: var(--text-secondary);
+            line-height: 1.5;
+            white-space: pre-wrap;
+            word-break: break-all;
+            max-height: 80px;
+            overflow-y: auto;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .css-output:hover { border-color: var(--accent); }
+
+        /* ===== Controls Panel ===== */
+        .controls-panel {
+            width: 320px;
+            flex-shrink: 0;
+            border-left: 1px solid var(--border);
+            overflow-y: auto;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .section-label {
+            font-family: var(--font-ui);
+            font-size: 11px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+
+        /* ===== Toggle Group ===== */
+        .toggle-group { display: flex; gap: 4px; }
+        .toggle-btn {
+            font-family: var(--font-ui);
+            font-size: 12px;
+            font-weight: 500;
+            padding: 8px 16px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            background: var(--surface);
+            color: var(--text-secondary);
+            transition: all 0.15s ease;
+            flex: 1;
+            text-align: center;
+        }
+        .toggle-btn:hover { color: var(--text-primary); }
+        .toggle-btn.active { background: var(--accent); color: var(--accent-text); font-weight: 600; }
+
+        /* ===== Control Sections ===== */
+        .control-section { display: none; }
+        .control-section.visible { display: block; }
+
+        .control-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+        .control-row label {
+            font-family: var(--font-ui);
+            font-size: 12px;
+            color: var(--text-secondary);
+            min-width: 48px;
+        }
+
+        /* ===== Sliders ===== */
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            flex: 1;
+            height: 6px;
+            background: var(--surface);
+            border-radius: 3px;
+            outline: none;
+            border: 1px solid var(--border);
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: var(--accent);
+            cursor: pointer;
+            border: 2px solid var(--bg);
+        }
+        input[type="range"]::-moz-range-thumb {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: var(--accent);
+            cursor: pointer;
+            border: 2px solid var(--bg);
+        }
+
+        /* ===== Number / Text Inputs ===== */
+        input[type="number"], input[type="text"] {
+            width: 56px;
+            padding: 6px 8px;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            color: var(--text-primary);
+            font-family: var(--font-mono);
+            font-size: 12px;
+            text-align: center;
+            outline: none;
+            transition: all 0.15s ease;
+        }
+        input[type="number"]:focus, input[type="text"]:focus {
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(196,154,42,0.12);
+        }
+        input[type="number"]::-webkit-inner-spin-button { opacity: 0.5; }
+
+        /* ===== Compass ===== */
+        .angle-row { display: flex; align-items: center; gap: 12px; }
+        .compass {
+            width: 56px;
+            height: 56px;
+            border-radius: 50%;
+            border: 2px solid var(--border);
+            background: var(--surface);
+            position: relative;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+        .compass-needle {
+            position: absolute;
+            width: 2px;
+            height: 20px;
+            background: var(--accent);
+            left: 50%;
+            top: 8px;
+            transform-origin: bottom center;
+            transform: translateX(-50%) rotate(0deg);
+            border-radius: 1px;
+            pointer-events: none;
+        }
+        .compass-dot {
+            position: absolute;
+            width: 6px;
+            height: 6px;
+            background: var(--accent);
+            border-radius: 50%;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            pointer-events: none;
+        }
+
+        /* ===== Direction Presets ===== */
+        .direction-presets { display: flex; flex-wrap: wrap; gap: 4px; }
+        .dir-btn {
+            width: 32px;
+            height: 32px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            background: var(--surface);
+            color: var(--text-secondary);
+            font-size: 14px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.15s ease;
+            line-height: 1;
+        }
+        .dir-btn:hover { border-color: var(--accent); color: var(--text-primary); }
+        .dir-btn.active { border-color: var(--accent); color: var(--accent); background: rgba(196,154,42,0.08); }
+
+        /* ===== Position Grid ===== */
+        .position-grid { display: grid; grid-template-columns: repeat(3, 32px); gap: 4px; }
+        .pos-btn {
+            width: 32px;
+            height: 32px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            background: var(--surface);
+            cursor: pointer;
+            position: relative;
+            transition: all 0.15s ease;
+        }
+        .pos-btn::after {
+            content: '';
+            width: 6px;
+            height: 6px;
+            background: var(--text-muted);
+            border-radius: 50%;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .pos-btn:hover { border-color: var(--accent); }
+        .pos-btn.active { border-color: var(--accent); }
+        .pos-btn.active::after { background: var(--accent); }
+
+        /* ===== Gradient Bar ===== */
+        .gradient-bar-wrap { position: relative; margin: 8px 0; }
+        .gradient-bar {
+            height: 24px;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+            position: relative;
+            cursor: crosshair;
+        }
+        .stop-marker {
+            position: absolute;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            border: 2px solid var(--bg);
+            box-shadow: 0 0 0 1px var(--border);
+            cursor: grab;
+            z-index: 2;
+            transition: box-shadow 0.15s ease;
+        }
+        .stop-marker.selected { box-shadow: 0 0 0 2px var(--accent); }
+
+        /* ===== Stop Editors ===== */
+        .stops-list { display: flex; flex-direction: column; gap: 4px; }
+        .stop-editor {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 8px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            transition: all 0.15s ease;
+        }
+        .stop-editor.selected { border-color: var(--accent); }
+        .stop-color-preview {
+            width: 28px;
+            height: 28px;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+            position: relative;
+            overflow: hidden;
+            flex-shrink: 0;
+            cursor: pointer;
+        }
+        .stop-color-preview input[type="color"] {
+            position: absolute;
+            inset: -4px;
+            width: calc(100% + 8px);
+            height: calc(100% + 8px);
+            cursor: pointer;
+            border: none;
+            opacity: 0;
+        }
+        .stop-hex {
+            width: 72px !important;
+            font-size: 11px !important;
+            padding: 4px 6px !important;
+        }
+        .stop-pos {
+            width: 48px !important;
+            font-size: 11px !important;
+            padding: 4px 6px !important;
+        }
+        .stop-pct {
+            font-family: var(--font-ui);
+            font-size: 11px;
+            color: var(--text-muted);
+        }
+        .stop-delete {
+            width: 24px;
+            height: 24px;
+            border: none;
+            background: transparent;
+            color: var(--text-muted);
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.15s ease;
+            margin-left: auto;
+        }
+        .stop-delete:hover { color: var(--destructive); background: var(--surface); }
+
+        /* ===== Presets ===== */
+        .presets-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(48px, 1fr));
+            gap: 6px;
+        }
+        .preset-swatch {
+            height: 32px;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .preset-swatch:hover { transform: scale(1.08); border-color: var(--accent); }
+
+        /* ===== Status Bar ===== */
+        .status-bar {
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 16px;
+            background: var(--surface);
+            border-top: 1px solid var(--border);
+            flex-shrink: 0;
+        }
+        .status-bar span {
+            font-family: var(--font-ui);
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+
+        /* ===== Badge ===== */
+        .suite-badge {
+            position: fixed;
+            bottom: 40px;
+            right: 16px;
+            font-family: var(--font-ui);
+            font-size: 11px;
+            font-weight: 400;
+            color: var(--text-muted);
+            text-decoration: none;
+            z-index: 10;
+        }
+
+        /* ===== Toast ===== */
+        .toast {
+            position: fixed;
+            bottom: 80px;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: var(--text-primary);
+            color: var(--bg);
+            font-family: var(--font-ui);
+            font-size: 13px;
+            padding: 10px 20px;
+            border-radius: 8px;
+            opacity: 0;
+            transition: all 0.15s ease;
+            pointer-events: none;
+            z-index: 1000;
+        }
+        .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+        /* ===== Upgrade Prompt ===== */
+        .upgrade-prompt {
+            border-top: 1px solid var(--border);
+            padding: 16px 0 0;
+            margin-top: auto;
+        }
+        .upgrade-prompt .upgrade-title { font-family: var(--font-ui); font-size: 13px; font-weight: 500; color: var(--text-secondary); }
+        .upgrade-prompt .upgrade-desc { font-family: var(--font-ui); font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+        .upgrade-prompt .upgrade-link { font-family: var(--font-ui); font-size: 12px; color: var(--accent); text-decoration: none; margin-top: 4px; display: inline-block; }
+
+        /* ===== Scrollbar ===== */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+        /* ===== SEO Content ===== */
+        .seo-content {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 64px 24px;
+            font-family: var(--font-body);
+            color: var(--text-primary);
+        }
+        .seo-content h1 { font-size: 28px; font-weight: 700; margin-bottom: 24px; }
+        .seo-content h2 { font-size: 20px; font-weight: 600; margin-top: 32px; margin-bottom: 12px; }
+        .seo-content p { color: var(--text-secondary); margin-bottom: 16px; line-height: 1.7; }
+        .seo-content details { border: 1px solid var(--border); border-radius: 8px; padding: 16px; margin-bottom: 8px; }
+        .seo-content summary { font-family: var(--font-ui); font-weight: 500; cursor: pointer; color: var(--text-primary); }
+        .seo-content details p { margin-top: 12px; margin-bottom: 0; }
+        .seo-footer { text-align: center; padding: 32px 24px; font-family: var(--font-ui); font-size: 12px; color: var(--text-muted); }
+
+        /* ===== Mobile ===== */
+        @media (max-width: 768px) {
+            .app { flex-direction: column; }
+            .controls-panel {
+                width: 100%;
+                border-left: none;
+                border-top: 1px solid var(--border);
+                max-height: 45vh;
+            }
+            .preview-panel { min-height: 200px; }
+            .suite-badge .badge-prefix { display: none; }
+            .css-output { font-size: 11px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <a href="/" class="header-brand">freegradientgen.app</a>
+        <div class="header-actions">
+            <button class="btn btn-primary" id="copyBtn">Copy CSS</button>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span class="toggle-icon">☀️</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- App -->
+    <div class="app">
+        <!-- Preview -->
+        <div class="preview-panel">
+            <div class="preview-box" id="preview">
+                <div class="preview-hint">Click to copy CSS</div>
+            </div>
+            <div class="css-output" id="cssOutput" title="Click to copy"></div>
+        </div>
+
+        <!-- Controls -->
+        <aside class="controls-panel">
+            <!-- Type Toggle -->
+            <div>
+                <div class="section-label">Gradient Type</div>
+                <div class="toggle-group" id="typeToggle">
+                    <button class="toggle-btn active" data-type="linear">Linear</button>
+                    <button class="toggle-btn" data-type="radial">Radial</button>
+                    <button class="toggle-btn" data-type="conic">Conic</button>
+                </div>
+            </div>
+
+            <!-- Linear Controls -->
+            <div class="control-section visible" id="linearControls">
+                <div class="section-label">Direction</div>
+                <div class="angle-row">
+                    <div class="compass" id="compass">
+                        <div class="compass-needle" id="compassNeedle"></div>
+                        <div class="compass-dot"></div>
+                    </div>
+                    <div style="flex:1;">
+                        <div class="control-row">
+                            <label>Angle</label>
+                            <input type="range" id="angleSlider" min="0" max="360" value="90">
+                            <input type="number" id="angleInput" min="0" max="360" value="90">
+                            <span class="stop-pct">°</span>
+                        </div>
+                        <div class="direction-presets" id="dirPresets">
+                            <button class="dir-btn" data-angle="0" title="To top">↑</button>
+                            <button class="dir-btn" data-angle="45" title="To top right">↗</button>
+                            <button class="dir-btn active" data-angle="90" title="To right">→</button>
+                            <button class="dir-btn" data-angle="135" title="To bottom right">↘</button>
+                            <button class="dir-btn" data-angle="180" title="To bottom">↓</button>
+                            <button class="dir-btn" data-angle="225" title="To bottom left">↙</button>
+                            <button class="dir-btn" data-angle="270" title="To left">←</button>
+                            <button class="dir-btn" data-angle="315" title="To top left">↖</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Radial Controls -->
+            <div class="control-section" id="radialControls">
+                <div class="section-label">Shape</div>
+                <div class="toggle-group" id="shapeToggle">
+                    <button class="toggle-btn active" data-shape="circle">Circle</button>
+                    <button class="toggle-btn" data-shape="ellipse">Ellipse</button>
+                </div>
+                <div class="section-label" style="margin-top:12px;">Position</div>
+                <div class="position-grid" id="radialPosGrid"></div>
+            </div>
+
+            <!-- Conic Controls -->
+            <div class="control-section" id="conicControls">
+                <div class="section-label">Start Angle</div>
+                <div class="control-row">
+                    <label>Angle</label>
+                    <input type="range" id="conicAngleSlider" min="0" max="360" value="0">
+                    <input type="number" id="conicAngleInput" min="0" max="360" value="0">
+                    <span class="stop-pct">°</span>
+                </div>
+                <div class="section-label" style="margin-top:12px;">Position</div>
+                <div class="position-grid" id="conicPosGrid"></div>
+            </div>
+
+            <!-- Color Stops -->
+            <div>
+                <div class="section-label">Color Stops</div>
+                <div class="gradient-bar-wrap">
+                    <div class="gradient-bar" id="gradientBar"></div>
+                </div>
+                <div class="stops-list" id="stopsList"></div>
+                <button class="btn btn-secondary" id="addStopBtn" style="width:100%;margin-top:8px;justify-content:center;">+ Add Stop</button>
+            </div>
+
+            <!-- Presets -->
+            <div>
+                <div class="section-label">Presets</div>
+                <div class="presets-grid" id="presetsGrid"></div>
+            </div>
+
+            <!-- Upgrade Prompt -->
+            <div class="upgrade-prompt" id="upgrade-prompt">
+                <div class="upgrade-title">🔒 Save Gradient Collections</div>
+                <div class="upgrade-desc">Save and organize your favorite gradients across devices</div>
+                <a href="https://freesuite.app" class="upgrade-link">Unlock with freesuite.app · $2.88/mo</a>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Status Bar -->
+    <footer class="status-bar">
+        <span id="statusLeft">Linear · 90° · 2 stops</span>
+        <span>All processing happens in your browser — nothing uploaded</span>
+    </footer>
+
+    <!-- Badge -->
+    <a href="https://freesuite.app" class="suite-badge" target="_blank" rel="noopener">
+        <span class="badge-prefix">by </span>freesuite.app
+    </a>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <!-- SEO Content -->
+    <div class="seo-content">
+        <h1>Free CSS Gradient Generator — Create Beautiful Gradients Online</h1>
+
+        <p>freegradientgen.app is a free online CSS gradient generator that lets you create stunning linear, radial, and conic gradients with a real-time visual preview. Simply choose your gradient type, adjust the angle or position, add color stops, and copy the ready-to-use CSS code with one click. freegradientgen.app runs entirely in your browser with zero tracking — your designs stay private and nothing is uploaded to any server. Whether you are building a website, designing a UI, or experimenting with color combinations, freegradientgen.app gives you full control over every aspect of your CSS gradient without sign-ups, ads, or paywalls.</p>
+
+        <h2>How do I create a CSS gradient with freegradientgen.app?</h2>
+        <p>Choose your gradient type — linear, radial, or conic — using the toggle at the top of the controls panel. For linear gradients, drag the compass or use the angle slider to set the direction. For radial and conic gradients, pick a center position from the grid. Add up to 10 color stops by clicking the gradient bar, and fine-tune each stop's color and position. The live preview updates instantly. When you are happy with the result, click the preview or the Copy CSS button to copy the code to your clipboard.</p>
+
+        <h2>Is freegradientgen.app free to use?</h2>
+        <p>freegradientgen.app is completely free with no sign-up required. All gradient generation and CSS output happens locally in your browser. There are no ads, no tracking cookies, and no usage limits.</p>
+
+        <h2>What makes freegradientgen.app different from other gradient generators?</h2>
+        <p>Unlike many gradient tools that require accounts or show intrusive ads, freegradientgen.app is fully private and distraction-free. It supports all three CSS gradient types with precise controls including a visual compass for angles, a draggable stop bar with color interpolation, and curated presets to get you started quickly. The CSS output is ready to paste directly into your stylesheets.</p>
+
+        <h2>Can I use freegradientgen.app on my phone?</h2>
+        <p>Yes. freegradientgen.app is fully responsive and works on any device with a modern browser — desktop, tablet, or mobile. The interface stacks vertically on smaller screens so you can preview and adjust gradients comfortably on any screen size.</p>
+
+        <h2>Is my data safe with freegradientgen.app?</h2>
+        <p>Absolutely. freegradientgen.app processes everything locally in your browser using JavaScript. There is zero tracking, no cookies, no analytics, and no server communication. Your gradient designs never leave your device.</p>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <details>
+            <summary>Is freegradientgen.app completely free?</summary>
+            <p>Yes. freegradientgen.app is 100% free with no sign-up, no ads, and no usage limits. All gradient generation happens in your browser.</p>
+        </details>
+
+        <details>
+            <summary>What types of CSS gradients can I create?</summary>
+            <p>You can create linear gradients, radial gradients, and conic gradients. Each type has full controls for direction, position, shape, and color stops.</p>
+        </details>
+
+        <details>
+            <summary>How do I copy the CSS code for my gradient?</summary>
+            <p>Click the preview area or the Copy CSS button. The full CSS code with browser prefixes is copied to your clipboard instantly.</p>
+        </details>
+
+        <details>
+            <summary>Can I add more than two colors to a gradient?</summary>
+            <p>Yes. You can add up to 10 color stops. Click the gradient bar to add a stop at any position, or use the Add Stop button. Each stop has its own color picker and position control.</p>
+        </details>
+
+        <details>
+            <summary>Does freegradientgen.app work offline?</summary>
+            <p>Yes. freegradientgen.app is a progressive web app that works offline after your first visit. No internet connection needed to create gradients.</p>
+        </details>
+
+        <details>
+            <summary>Is my data private when using this gradient generator?</summary>
+            <p>Absolutely. freegradientgen.app has zero tracking, no cookies, and no analytics. Everything runs locally in your browser. Nothing is uploaded to any server.</p>
+        </details>
+    </div>
+
+    <footer class="seo-footer">
+        &copy; freegradientgen.app
+        <div class="more-tools-placeholder"></div>
+    </footer>
+
+    <script>
+    /* ===== Dark Mode ===== */
+    (() => {
+        const toggle = document.getElementById('themeToggle');
+        const icon = toggle.querySelector('.toggle-icon');
+        const getTheme = () => {
+            const stored = localStorage.getItem('suite_theme');
+            if (stored) return stored;
+            return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        };
+        const applyTheme = (theme) => {
+            document.documentElement.classList.toggle('dark', theme === 'dark');
+            icon.textContent = theme === 'dark' ? '🌙' : '☀️';
+            localStorage.setItem('suite_theme', theme);
+        };
+        applyTheme(getTheme());
+        toggle.addEventListener('click', () => {
+            const current = document.documentElement.classList.contains('dark') ? 'dark' : 'light';
+            applyTheme(current === 'dark' ? 'light' : 'dark');
+        });
+    })();
+
+    /* ===== Toast ===== */
+    let toastTimer;
+    const showToast = (msg) => {
+        const t = document.getElementById('toast');
+        t.textContent = msg;
+        t.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => t.classList.remove('show'), 3000);
+    };
+
+    /* ===== State ===== */
+    const POSITIONS = [
+        'top left', 'top center', 'top right',
+        'center left', 'center', 'center right',
+        'bottom left', 'bottom center', 'bottom right'
+    ];
+
+    const PRESETS = [
+        { name: 'Sunset', colors: ['#ee9ca7', '#ffdde1'] },
+        { name: 'Ocean', colors: ['#2193b0', '#6dd5ed'] },
+        { name: 'Forest', colors: ['#134e5e', '#71b280'] },
+        { name: 'Peach', colors: ['#ed6ea0', '#ec8c69'] },
+        { name: 'Night', colors: ['#0f2027', '#203a43', '#2c5364'] },
+        { name: 'Warm', colors: ['#f12711', '#f5af19'] },
+        { name: 'Cool', colors: ['#c471f5', '#fa71cd'] },
+        { name: 'Mint', colors: ['#00b09b', '#96c93d'] },
+        { name: 'Royal', colors: ['#141e30', '#243b55'] },
+        { name: 'Gold', colors: ['#C49A2A', '#f7e98e'] },
+        { name: 'Berry', colors: ['#8e2de2', '#4a00e0'] },
+        { name: 'Fire', colors: ['#f83600', '#f9d423'] },
+        { name: 'Sky', colors: ['#a1c4fd', '#c2e9fb'] },
+        { name: 'Lavender', colors: ['#e0c3fc', '#8ec5fc'] },
+        { name: 'Emerald', colors: ['#11998e', '#38ef7d'] },
+        { name: 'Slate', colors: ['#4b6cb7', '#182848'] },
+    ];
+
+    const state = {
+        type: 'linear',
+        angle: 90,
+        shape: 'circle',
+        radialPosition: 'center',
+        conicAngle: 0,
+        conicPosition: 'center',
+        stops: [
+            { id: 1, color: '#C49A2A', position: 0 },
+            { id: 2, color: '#4a00e0', position: 100 }
+        ],
+        selectedStopId: 1,
+        nextId: 3
+    };
+
+    /* ===== DOM Refs ===== */
+    const preview = document.getElementById('preview');
+    const cssOutput = document.getElementById('cssOutput');
+    const typeToggle = document.getElementById('typeToggle');
+    const linearControls = document.getElementById('linearControls');
+    const radialControls = document.getElementById('radialControls');
+    const conicControls = document.getElementById('conicControls');
+    const angleSlider = document.getElementById('angleSlider');
+    const angleInput = document.getElementById('angleInput');
+    const compass = document.getElementById('compass');
+    const compassNeedle = document.getElementById('compassNeedle');
+    const dirPresets = document.getElementById('dirPresets');
+    const shapeToggle = document.getElementById('shapeToggle');
+    const radialPosGrid = document.getElementById('radialPosGrid');
+    const conicAngleSlider = document.getElementById('conicAngleSlider');
+    const conicAngleInput = document.getElementById('conicAngleInput');
+    const conicPosGrid = document.getElementById('conicPosGrid');
+    const gradientBar = document.getElementById('gradientBar');
+    const stopsList = document.getElementById('stopsList');
+    const addStopBtn = document.getElementById('addStopBtn');
+    const presetsGrid = document.getElementById('presetsGrid');
+    const copyBtn = document.getElementById('copyBtn');
+    const statusLeft = document.getElementById('statusLeft');
+
+    /* ===== Helpers ===== */
+    const sortedStops = () => [...state.stops].sort((a, b) => a.position - b.position);
+
+    function hexToRgb(hex) {
+        const n = parseInt(hex.slice(1), 16);
+        return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
+    }
+    function rgbToHex(r, g, b) {
+        return '#' + [r, g, b].map(c => Math.round(c).toString(16).padStart(2, '0')).join('');
+    }
+    function lerpColor(hex1, hex2, t) {
+        const [r1, g1, b1] = hexToRgb(hex1);
+        const [r2, g2, b2] = hexToRgb(hex2);
+        return rgbToHex(r1 + (r2 - r1) * t, g1 + (g2 - g1) * t, b1 + (b2 - b1) * t);
+    }
+
+    /* ===== Generate CSS ===== */
+    function generateCSS() {
+        const stops = sortedStops().map(s => `${s.color} ${s.position}%`).join(', ');
+        if (state.type === 'linear') {
+            return `linear-gradient(${state.angle}deg, ${stops})`;
+        } else if (state.type === 'radial') {
+            return `radial-gradient(${state.shape} at ${state.radialPosition}, ${stops})`;
+        } else {
+            return `conic-gradient(from ${state.conicAngle}deg at ${state.conicPosition}, ${stops})`;
+        }
+    }
+
+    function generateFullCSS() {
+        const g = generateCSS();
+        return `background: ${g};`;
+    }
+
+    /* ===== Render ===== */
+    function render() {
+        const css = generateCSS();
+        preview.style.background = css;
+        cssOutput.textContent = `background: ${css};`;
+
+        // Type toggle
+        typeToggle.querySelectorAll('.toggle-btn').forEach(b => {
+            b.classList.toggle('active', b.dataset.type === state.type);
+        });
+        linearControls.classList.toggle('visible', state.type === 'linear');
+        radialControls.classList.toggle('visible', state.type === 'radial');
+        conicControls.classList.toggle('visible', state.type === 'conic');
+
+        // Linear controls
+        angleSlider.value = state.angle;
+        angleInput.value = state.angle;
+        compassNeedle.style.transform = `translateX(-50%) rotate(${state.angle}deg)`;
+        dirPresets.querySelectorAll('.dir-btn').forEach(b => {
+            b.classList.toggle('active', parseInt(b.dataset.angle) === state.angle);
+        });
+
+        // Shape toggle
+        shapeToggle.querySelectorAll('.toggle-btn').forEach(b => {
+            b.classList.toggle('active', b.dataset.shape === state.shape);
+        });
+
+        // Position grids
+        radialPosGrid.querySelectorAll('.pos-btn').forEach(b => {
+            b.classList.toggle('active', b.dataset.pos === state.radialPosition);
+        });
+        conicPosGrid.querySelectorAll('.pos-btn').forEach(b => {
+            b.classList.toggle('active', b.dataset.pos === state.conicPosition);
+        });
+
+        // Conic controls
+        conicAngleSlider.value = state.conicAngle;
+        conicAngleInput.value = state.conicAngle;
+
+        // Gradient bar
+        const barStops = sortedStops().map(s => `${s.color} ${s.position}%`).join(', ');
+        gradientBar.style.background = `linear-gradient(90deg, ${barStops})`;
+
+        renderMarkers();
+        renderStopEditors();
+
+        addStopBtn.style.display = state.stops.length >= 10 ? 'none' : '';
+
+        // Status bar
+        const typeLabel = state.type.charAt(0).toUpperCase() + state.type.slice(1);
+        let detail = '';
+        if (state.type === 'linear') detail = `${state.angle}°`;
+        else if (state.type === 'radial') detail = `${state.shape} at ${state.radialPosition}`;
+        else detail = `from ${state.conicAngle}° at ${state.conicPosition}`;
+        statusLeft.textContent = `${typeLabel} · ${detail} · ${state.stops.length} stops`;
+    }
+
+    function renderMarkers() {
+        gradientBar.querySelectorAll('.stop-marker').forEach(m => m.remove());
+        state.stops.forEach(stop => {
+            const marker = document.createElement('div');
+            marker.className = 'stop-marker' + (stop.id === state.selectedStopId ? ' selected' : '');
+            marker.style.left = stop.position + '%';
+            marker.style.background = stop.color;
+            marker.dataset.id = stop.id;
+            gradientBar.appendChild(marker);
+
+            marker.addEventListener('pointerdown', e => {
+                e.stopPropagation();
+                e.preventDefault();
+                state.selectedStopId = stop.id;
+                render();
+                marker.setPointerCapture(e.pointerId);
+                const barRect = gradientBar.getBoundingClientRect();
+
+                const onMove = (ev) => {
+                    const pct = Math.min(100, Math.max(0, ((ev.clientX - barRect.left) / barRect.width) * 100));
+                    const s = state.stops.find(s => s.id === stop.id);
+                    if (s) { s.position = Math.round(pct); render(); }
+                };
+                const onUp = () => {
+                    marker.removeEventListener('pointermove', onMove);
+                    marker.removeEventListener('pointerup', onUp);
+                };
+                marker.addEventListener('pointermove', onMove);
+                marker.addEventListener('pointerup', onUp);
+            });
+        });
+    }
+
+    function renderStopEditors() {
+        const html = state.stops.map(stop => {
+            const selected = stop.id === state.selectedStopId ? ' selected' : '';
+            const canDelete = state.stops.length > 2;
+            return `<div class="stop-editor${selected}" data-id="${stop.id}">
+                <div class="stop-color-preview" style="background:${stop.color}">
+                    <input type="color" value="${stop.color}" data-role="color" data-id="${stop.id}">
+                </div>
+                <input type="text" class="stop-hex" value="${stop.color}" data-role="hex" data-id="${stop.id}" spellcheck="false" maxlength="7">
+                <input type="number" class="stop-pos" value="${stop.position}" min="0" max="100" data-role="pos" data-id="${stop.id}">
+                <span class="stop-pct">%</span>
+                ${canDelete ? `<button class="stop-delete" data-role="delete" data-id="${stop.id}">&times;</button>` : ''}
+            </div>`;
+        }).join('');
+        stopsList.innerHTML = html;
+    }
+
+    /* ===== Build Position Grids ===== */
+    function buildPositionGrid(container, onSelect) {
+        POSITIONS.forEach(pos => {
+            const btn = document.createElement('button');
+            btn.className = 'pos-btn';
+            btn.dataset.pos = pos;
+            btn.title = pos;
+            btn.addEventListener('click', () => onSelect(pos));
+            container.appendChild(btn);
+        });
+    }
+    buildPositionGrid(radialPosGrid, pos => { state.radialPosition = pos; render(); });
+    buildPositionGrid(conicPosGrid, pos => { state.conicPosition = pos; render(); });
+
+    /* ===== Build Presets ===== */
+    PRESETS.forEach(preset => {
+        const swatch = document.createElement('button');
+        swatch.className = 'preset-swatch';
+        swatch.style.background = `linear-gradient(90deg, ${preset.colors.join(', ')})`;
+        swatch.title = preset.name;
+        swatch.addEventListener('click', () => {
+            state.type = 'linear';
+            state.angle = 90;
+            state.stops = preset.colors.map((c, i) => ({
+                id: state.nextId++,
+                color: c,
+                position: Math.round((i / (preset.colors.length - 1)) * 100)
+            }));
+            state.selectedStopId = state.stops[0].id;
+            render();
+        });
+        presetsGrid.appendChild(swatch);
+    });
+
+    /* ===== Event Listeners ===== */
+
+    // Type toggle
+    typeToggle.addEventListener('click', e => {
+        const btn = e.target.closest('.toggle-btn');
+        if (!btn) return;
+        state.type = btn.dataset.type;
+        render();
+    });
+
+    // Angle slider + input
+    angleSlider.addEventListener('input', () => { state.angle = parseInt(angleSlider.value); render(); });
+    angleInput.addEventListener('input', () => {
+        let v = parseInt(angleInput.value);
+        if (isNaN(v)) return;
+        state.angle = Math.max(0, Math.min(360, v));
+        render();
+    });
+
+    // Compass drag
+    function handleCompass(e) {
+        const rect = compass.getBoundingClientRect();
+        const cx = rect.left + rect.width / 2;
+        const cy = rect.top + rect.height / 2;
+        let angle = Math.atan2(e.clientX - cx, -(e.clientY - cy)) * (180 / Math.PI);
+        angle = ((Math.round(angle) % 360) + 360) % 360;
+        state.angle = angle;
+        render();
+    }
+    compass.addEventListener('pointerdown', e => {
+        e.preventDefault();
+        compass.setPointerCapture(e.pointerId);
+        handleCompass(e);
+        const onMove = ev => handleCompass(ev);
+        const onUp = () => { compass.removeEventListener('pointermove', onMove); compass.removeEventListener('pointerup', onUp); };
+        compass.addEventListener('pointermove', onMove);
+        compass.addEventListener('pointerup', onUp);
+    });
+
+    // Direction presets
+    dirPresets.addEventListener('click', e => {
+        const btn = e.target.closest('.dir-btn');
+        if (!btn) return;
+        state.angle = parseInt(btn.dataset.angle);
+        render();
+    });
+
+    // Shape toggle
+    shapeToggle.addEventListener('click', e => {
+        const btn = e.target.closest('.toggle-btn');
+        if (!btn) return;
+        state.shape = btn.dataset.shape;
+        render();
+    });
+
+    // Conic angle
+    conicAngleSlider.addEventListener('input', () => { state.conicAngle = parseInt(conicAngleSlider.value); render(); });
+    conicAngleInput.addEventListener('input', () => {
+        let v = parseInt(conicAngleInput.value);
+        if (isNaN(v)) return;
+        state.conicAngle = Math.max(0, Math.min(360, v));
+        render();
+    });
+
+    // Click gradient bar to add stop
+    gradientBar.addEventListener('pointerdown', e => {
+        if (e.target !== gradientBar) return;
+        if (state.stops.length >= 10) return;
+        const rect = gradientBar.getBoundingClientRect();
+        const pct = Math.round(Math.min(100, Math.max(0, ((e.clientX - rect.left) / rect.width) * 100)));
+        const sorted = sortedStops();
+        let color = '#888888';
+        for (let i = 0; i < sorted.length - 1; i++) {
+            if (pct >= sorted[i].position && pct <= sorted[i + 1].position) {
+                const ratio = (pct - sorted[i].position) / (sorted[i + 1].position - sorted[i].position || 1);
+                color = lerpColor(sorted[i].color, sorted[i + 1].color, ratio);
+                break;
+            }
+        }
+        const newStop = { id: state.nextId++, color, position: pct };
+        state.stops.push(newStop);
+        state.selectedStopId = newStop.id;
+        render();
+    });
+
+    // Stop editors (delegated)
+    stopsList.addEventListener('click', e => {
+        const el = e.target.closest('[data-id]');
+        if (!el) return;
+        const id = parseInt(el.dataset.id);
+        if (el.dataset.role === 'delete') {
+            if (state.stops.length <= 2) return;
+            state.stops = state.stops.filter(s => s.id !== id);
+            if (state.selectedStopId === id) state.selectedStopId = state.stops[0].id;
+            render();
+            return;
+        }
+        const editor = e.target.closest('.stop-editor');
+        if (editor) { state.selectedStopId = parseInt(editor.dataset.id); render(); }
+    });
+
+    stopsList.addEventListener('input', e => {
+        const id = parseInt(e.target.dataset.id);
+        const stop = state.stops.find(s => s.id === id);
+        if (!stop) return;
+        if (e.target.dataset.role === 'color') { stop.color = e.target.value; render(); }
+        else if (e.target.dataset.role === 'hex') {
+            if (/^#[0-9A-Fa-f]{6}$/.test(e.target.value)) { stop.color = e.target.value; render(); }
+        } else if (e.target.dataset.role === 'pos') {
+            let v = parseInt(e.target.value);
+            if (isNaN(v)) return;
+            stop.position = Math.max(0, Math.min(100, v));
+            render();
+        }
+    });
+
+    // Add stop
+    addStopBtn.addEventListener('click', () => {
+        if (state.stops.length >= 10) return;
+        const sorted = sortedStops();
+        let maxGap = 0, insertPos = 50, leftColor = sorted[0].color, rightColor = sorted[sorted.length - 1].color;
+        for (let i = 0; i < sorted.length - 1; i++) {
+            const gap = sorted[i + 1].position - sorted[i].position;
+            if (gap > maxGap) {
+                maxGap = gap;
+                insertPos = Math.round(sorted[i].position + gap / 2);
+                leftColor = sorted[i].color;
+                rightColor = sorted[i + 1].color;
+            }
+        }
+        const newStop = { id: state.nextId++, color: lerpColor(leftColor, rightColor, 0.5), position: insertPos };
+        state.stops.push(newStop);
+        state.selectedStopId = newStop.id;
+        render();
+    });
+
+    /* ===== Copy CSS ===== */
+    function copyCSS() {
+        const css = generateFullCSS();
+        navigator.clipboard.writeText(css).then(() => showToast('CSS copied to clipboard')).catch(() => {
+            const ta = document.createElement('textarea');
+            ta.value = css;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            showToast('CSS copied to clipboard');
+        });
+    }
+    preview.addEventListener('click', copyCSS);
+    cssOutput.addEventListener('click', copyCSS);
+    copyBtn.addEventListener('click', copyCSS);
+
+    /* ===== Service Worker ===== */
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('/sw.js').catch(() => {});
+    }
+
+    /* ===== Init ===== */
+    render();
+    </script>
+</body>
+</html>

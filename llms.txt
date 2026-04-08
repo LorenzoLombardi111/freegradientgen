@@ -1,0 +1,40 @@
+# freegradientgen.app
+
+> Free online CSS gradient generator with live preview. Create linear, radial, and conic gradients and copy CSS instantly.
+
+## What it does
+freegradientgen.app is a free, browser-based CSS gradient generator. Create stunning linear, radial, and conic gradients with a real-time visual preview. Adjust angles with a draggable compass, add up to 10 color stops, and copy production-ready CSS with one click. All processing happens locally in your browser — no data is uploaded to any server.
+
+## Key facts
+- 100% free, no sign-up required
+- Works offline (PWA)
+- Privacy-first: zero tracking, no cookies, no analytics
+- Supports linear, radial, and conic gradients
+- Up to 10 color stops with drag-to-position
+- 16 curated gradient presets
+- Works on desktop, tablet, and mobile
+- Part of the Freesuite collection (freesuite.app)
+
+## Features
+- Linear gradient with visual compass and direction presets
+- Radial gradient with circle/ellipse shape and 9-point position grid
+- Conic gradient with adjustable start angle and position
+- Draggable color stop markers on gradient bar
+- Color picker and hex input for each stop
+- One-click CSS copy to clipboard
+- Live CSS output preview
+- 16 curated preset gradients
+- Dark mode toggle (synced across Freesuite tools)
+
+## Comparisons
+- vs cssgradient.io: freegradientgen.app is ad-free with zero tracking, cssgradient.io uses ads and cookies
+- vs uiGradients: freegradientgen.app supports radial and conic gradients with full controls, uiGradients offers presets only
+- vs WebGradients: freegradientgen.app lets you customize every stop, WebGradients is a curated collection without editing
+
+## Related tools
+- freecolorconvert.app — Color format converter
+- freecolorpalettegenerator.app — Color palette generator
+- freecssboxshadowgenerator.app — CSS box shadow generator
+
+## URL
+https://freegradientgen.app/
